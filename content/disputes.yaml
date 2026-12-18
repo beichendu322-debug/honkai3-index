@@ -1,0 +1,39 @@
+- id: p2done
+  entry_slug: event-p2-end
+  entry_title: 从此，拥抱未来
+  topic: 第二部算不算完结
+  claims:
+    - claim: 8月7日主线正式完结，伏笔基本收尾。
+      source: TapTap 崩坏3论坛
+      needs_verification: false
+    - claim: 终章上线，但第二部剧情并未完全结束，还有收尾内容。
+      source: 网易云游戏
+      needs_verification: false
+- id: seq13
+  entry_slug: herrscher-13
+  entry_title: 第13律者 · 人之律者 / 始源之律者
+  topic: 始源之律者排第几
+  claims:
+    - claim: 列为第十三律者，上世代称“人之律者”。
+      source: 中文维基百科《崩坏3》条目
+      needs_verification: false
+    - claim: 在序列表里列为“序列0”。
+      source: 萌娘百科《律者》条目
+      needs_verification: false
+- id: k1code
+  entry_slug: key-01
+  entry_title: 第1神之键 · 虚空万藏
+  topic: 第一神之键的代号
+  claims:
+    - claim: 代号为“拟态之键”。
+      source: 17173《崩坏3神之键哪13把》
+      needs_verification: false
+    - claim: 代号为“启示之键”。
+      source: 百度文库《十四位律者权能全解析》
+      needs_verification: false
+    - claim: 称其为“理之键”。
+      source: Iefans《崩坏3现有神之键破坏力排名》
+      needs_verification: false
+    - claim: 需以游戏内或官方设定集的原文为准。
+      source: 官方出处待核
+      needs_verification: true

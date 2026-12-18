@@ -1,0 +1,130 @@
+- slug: factions
+  name: 势力与组织
+  name_en: Factions & Organizations
+  description: 跨越前文明、本世代与火星篇的各大抗崩坏组织、门派与团体。
+  sort_order: 10
+- slug: factions-pre
+  name: 前文明组织
+  name_en: Previous Era Organizations
+  parent: factions
+  description: 上世代文明建立的抗崩坏机构与战士团体。
+  sort_order: 11
+- slug: factions-current
+  name: 本世代组织
+  name_en: Current Era Organizations
+  parent: factions
+  description: 本世代的抗崩坏组织与江湖门派（含天命、逆熵、世界蛇、太虚剑派等）。
+  sort_order: 12
+- slug: factions-other
+  name: 异星与火星团体
+  name_en: Extraterrestrial & Mars Groups
+  parent: factions
+  description: 第1.5部与第二部登场的异星文明及主角团体。
+  sort_order: 13
+- slug: characters
+  name: 人物
+  name_en: Characters
+  description: 按主要登场篇章归类的角色条目。
+  sort_order: 20
+- slug: chars-pre
+  name: 前文明人物
+  name_en: Previous Era Characters
+  parent: characters
+  sort_order: 21
+- slug: chars-old
+  name: 本世代前史人物
+  name_en: Historical Era Characters
+  parent: characters
+  sort_order: 22
+- slug: chars-p1
+  name: 第一部人物
+  name_en: Part 1 Characters
+  parent: characters
+  sort_order: 23
+- slug: chars-p15
+  name: 第1.5部人物
+  name_en: Part 1.5 Characters
+  parent: characters
+  sort_order: 24
+- slug: chars-p2
+  name: 第二部人物
+  name_en: Part 2 Characters
+  parent: characters
+  sort_order: 25
+- slug: events
+  name: 历史与事件
+  name_en: History & Events
+  description: 从五万年前到第二部终章的关键剧情事件。
+  sort_order: 30
+- slug: events-pre
+  name: 前文明事件
+  name_en: Previous Era Events
+  parent: events
+  sort_order: 31
+- slug: events-old
+  name: 本世代前史事件
+  name_en: Historical Events
+  parent: events
+  sort_order: 32
+- slug: events-p1
+  name: 第一部事件
+  name_en: Part 1 Events
+  parent: events
+  sort_order: 33
+- slug: events-p15
+  name: 第1.5部事件
+  name_en: Part 1.5 Events
+  parent: events
+  sort_order: 34
+- slug: events-p2
+  name: 第二部事件
+  name_en: Part 2 Events
+  parent: events
+  sort_order: 35
+- slug: locations
+  name: 世界与地点
+  name_en: Worlds & Locations
+  description: 重要地理地点、城市与世界泡。
+  sort_order: 40
+- slug: lore-artifacts
+  name: 崩坏、律者与器物
+  name_en: Honkai, Herrschers & Artifacts
+  description: 崩坏机制、序列律者及前文明遗留的神之键。
+  sort_order: 50
+- slug: honkai-concepts
+  name: 崩坏概念
+  name_en: Honkai Concepts
+  parent: lore-artifacts
+  sort_order: 51
+- slug: herrschers
+  name: 律者
+  name_en: Herrschers
+  parent: lore-artifacts
+  description: 十四位序列律者及序列之外的律者形态。
+  sort_order: 52
+- slug: divine-keys
+  name: 神之键
+  name_en: Divine Keys
+  parent: lore-artifacts
+  description: 前文明以律者核心与魂钢锻造的十三把弑神兵装。
+  sort_order: 53
+- slug: maintenance
+  name: 维基考据与维护
+  name_en: Canon & Maintenance
+  description: 设定分歧、待核说法与待补正文追踪。
+  sort_order: 90
+- slug: disputes-cat
+  name: 含设定分歧条目
+  name_en: Entries with Canon Disputes
+  parent: maintenance
+  sort_order: 91
+- slug: needs-citation
+  name: 待核条目
+  name_en: Needs Citation (待核)
+  parent: maintenance
+  sort_order: 92
+- slug: stubs
+  name: 待补条目
+  name_en: Stubs (待补)
+  parent: maintenance
+  sort_order: 93
